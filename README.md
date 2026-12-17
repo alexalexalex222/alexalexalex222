@@ -8,7 +8,7 @@ I work with AI coding tools to build experiments you can inspect. A question tha
 
 [![Two twelve-step drum patterns in the Interval Twins player](https://raw.githubusercontent.com/alexalexalex222/interval-twins/main/preview.png)](https://github.com/alexalexalex222/interval-twins)
 
-[Download the offline player](https://github.com/alexalexalex222/interval-twins/raw/refs/heads/main/index.html) · [Check the math](https://github.com/alexalexalex222/interval-twins/blob/main/verify.py)
+[Download the ZIP](https://github.com/alexalexalex222/interval-twins/archive/refs/heads/main.zip), unzip it and open **index.html** in a browser. [Check the math](https://github.com/alexalexalex222/interval-twins/blob/main/verify.py)
 
 ### Two designs scored 8/10. One was too wide for the phone.
 
