@@ -1,23 +1,35 @@
 # Alex Burkhart
 
-I work with AI coding tools to build experiments you can inspect. A question that keeps coming up in my work is **what did the score miss?**
+I build AI agent systems and use them to run my own businesses.
 
-### Two rhythms with the same distance chart
+I run [FoldOps](https://www.foldops.com), a growth studio in North Georgia. I built and trained the AI system behind it, and it has produced nearly 1,000 custom websites, including drafts. I also built [FreezeBreeze](https://www.foldops.com/work/freezebreeze), a personal cooler brand. I sourced the product, built the store, ran the ads and managed around 1,500 affiliates. In 2024 it did 500+ orders and $16k a week.
 
-[Interval Twins](https://github.com/alexalexalex222/interval-twins) lets you hear the difference. Count the distances between drum hits and 23 pairs of rhythms tie. Count three carefully chosen triangles and you can tell every pair apart. Try removing one and listen to pair 13.
+By my own estimate, I have more than 30,000 hours in all of it. These are the tools I've made public.
 
-[![Two twelve-step drum patterns in the Interval Twins player](https://raw.githubusercontent.com/alexalexalex222/interval-twins/main/preview.png)](https://github.com/alexalexalex222/interval-twins)
+## [Loop Factory](https://github.com/alexalexalex222/Loop-Factory-mcp-public)
 
-[Download the ZIP](https://github.com/alexalexalex222/interval-twins/archive/refs/heads/main.zip), unzip it and open **index.html** in a browser. [Check the math](https://github.com/alexalexalex222/interval-twins/blob/main/verify.py)
+**Makes AI agents prove they got better.**
 
-### Two designs scored 8/10. One was too wide for the phone.
+An agent will always tell you its new version is an improvement. Loop Factory checks. It goes through past agent sessions, finds a workflow that worked and freezes it. Then it writes challengers, runs them against the original on the same test cases and recalculates the scores from the saved outputs. Whatever wins lands on my desk to approve or deny. No model can promote itself.
 
-[North Window](https://github.com/alexalexalex222/frontend-design-loop-mcp/tree/main/examples/north-window) asks a first-time stargazer when to arrive. One revision made the time clearer. Another needed 380 pixels on a 375-pixel screen. Walk through the screenshots and the rollback, then [judge five more design briefs](https://github.com/alexalexalex222/frontend-design-loop-mcp/tree/main/docs/study).
+[![The Loop Factory approval desk, with two measured improvements waiting for a decision](https://raw.githubusercontent.com/alexalexalex222/Loop-Factory-mcp-public/main/submission/evidence/production-frontier-20260720/screenshots/approval-desk-desktop.png)](https://github.com/alexalexalex222/Loop-Factory-mcp-public)
 
-### What earns a change to an automated workflow?
+In the July production run, the original workflow scored 0.62 for quality. Both rewrites got every test case right in all three rounds and used slightly fewer tokens. [Read the report](https://github.com/alexalexalex222/Loop-Factory-mcp-public/blob/main/submission/evidence/production-frontier-20260720/FINAL_PRODUCTION_REPORT.md), or clone the repo and run `npm run verify:submission` to check the evidence yourself.
 
-[Loop Factory](https://github.com/alexalexalex222/Loop-Factory-mcp-public) runs competing procedures against a frozen baseline. In [one recorded comparison](https://github.com/alexalexalex222/Loop-Factory-mcp-public/tree/main/submission/evidence/production-frontier-20260720), two alternatives scored higher. Both went to human review. Neither was automatically adopted.
+It runs locally with zero dependencies, as an MCP server or from the command line. The two loops inside it have their own repos. [Strip Miner](https://github.com/alexalexalex222/strip-miner-loop) finds the workflows worth keeping, and [Loop-de-loop](https://github.com/alexalexalex222/loop-de-loop) hardens them.
+
+## [Frontend Design Loop](https://github.com/alexalexalex222/frontend-design-loop-mcp)
+
+**Makes a coding agent look at what it built.**
+
+It opens the page in a real browser at phone and desktop sizes, clicks through what a visitor came to do and compares the new version with the old one. If the redesign isn't better, the original stays. It connects to your coding agent over MCP and runs on macOS, Linux and Windows.
+
+## [Reasoning Swarm](https://github.com/alexalexalex222/reasoning-swarm)
+
+**Makes Claude Code investigate before it edits.**
+
+A set of skills that sizes up a task and picks how much thinking it needs, from a quick check to ten separate angles merged into one decision. It installs with one command.
 
 ---
 
-I set the direction for this portfolio and use AI agents for design, coding and testing. For Interval Twins, Codex also proposed the experiment and performed the enumeration. The repository includes the source, a separate checker and the limits of the result.
+Want this kind of system working in your business? [Start at foldops.com](https://www.foldops.com).
