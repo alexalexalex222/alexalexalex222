@@ -8,13 +8,13 @@ By my own estimate, I have more than 30,000 hours in all of it. These are the to
 
 ## [Loop Factory](https://github.com/alexalexalex222/Loop-Factory-mcp-public)
 
-**Makes AI agents prove they got better.**
+**Finds out if the lines in your agent's rules do anything.**
 
-An agent will always tell you its new version is an improvement. Loop Factory checks. It goes through past agent sessions, finds a workflow that worked and freezes it. Then it writes challengers, runs them against the original on the same test cases and recalculates the scores from the saved outputs. Whatever wins lands on my desk to approve or deny. No model can promote itself.
+Rules files fill up with lines like "IMPORTANT: YOU MUST write tests first." Loop Factory tests a line the way you'd test a medicine. Your own agent does the same small coding jobs without it, with it, and with a placebo sentence of the same length. A program checks the work. When the test is too small to know, it says so.
 
-[![The Loop Factory approval desk, with two measured improvements waiting for a decision](https://raw.githubusercontent.com/alexalexalex222/Loop-Factory-mcp-public/main/submission/evidence/production-frontier-20260720/screenshots/approval-desk-desktop.png)](https://github.com/alexalexalex222/Loop-Factory-mcp-public)
+[![A finished Loop Factory test. The shouted rule got 13 of 21 jobs right, no rules got 13 and a placebo got 12, so the answer is: this test couldn't tell.](https://raw.githubusercontent.com/alexalexalex222/Loop-Factory-mcp-public/main/docs/result.png)](https://github.com/alexalexalex222/Loop-Factory-mcp-public)
 
-In the July production run, the original workflow scored 0.62 for quality. Both rewrites got every test case right in all three rounds and used slightly fewer tokens. [Read the report](https://github.com/alexalexalex222/Loop-Factory-mcp-public/blob/main/submission/evidence/production-frontier-20260720/FINAL_PRODUCTION_REPORT.md), or clone the repo and run `npm run verify:submission` to check the evidence yourself.
+The bigger half improves whole workflows. Agents write the changes, each one runs against the original on the same test cases, and whatever wins lands on my desk to approve or deny. In the July production run, the original workflow scored 0.62 for quality. Both rewrites got every test case right in all three rounds and used slightly fewer tokens. [Read the report](https://github.com/alexalexalex222/Loop-Factory-mcp-public/blob/main/submission/evidence/production-frontier-20260720/FINAL_PRODUCTION_REPORT.md).
 
 It runs locally with zero dependencies, as an MCP server or from the command line. The two loops inside it have their own repos. [Strip Miner](https://github.com/alexalexalex222/strip-miner-loop) finds the workflows worth keeping, and [Loop-de-loop](https://github.com/alexalexalex222/loop-de-loop) hardens them.
 
