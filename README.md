@@ -28,7 +28,7 @@ It opens the page in a real browser at phone and desktop sizes, clicks through w
 
 **Makes Claude Code investigate before it edits.**
 
-A set of skills that sizes up a task and picks how much thinking it needs, from a quick check to ten separate angles merged into one decision. It installs with one command.
+For the bug that survived the first fix. The agent has to separate what it checked from what it only assumed. If it's still stuck, it sends helpers who get the facts and not its theory, so they can't just agree with it. It installs with one command.
 
 ---
 
